@@ -1,0 +1,138 @@
+*{
+    /* outline: 1px solid red; */
+    padding: 0px;
+    margin: 0px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+nav{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 10px;
+}
+nav button{
+    background-color: #4a0194;
+    color: white;
+    border: 0px;
+    padding: 10px 30px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+nav button:active{
+    transform: translateY(3px);
+}
+nav div{
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background-image: url(KelajakLogo.jpg);
+    background-size: 150%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+nav section {
+    width: 400px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+nav section a{
+    text-decoration: none;
+    font-size: 20px;
+}
+nav input{
+    background-image: url(search.png);
+    background-repeat: no-repeat;
+    background-size: 35px;
+    background-position: 5px;
+    padding: 15px 15px 15px 40px;
+    width: 350px;
+    border-radius: 10px;
+    border: 1px solid #999;
+}
+/* ************************************************************************************************* */
+header{
+    height: 500px;
+    background: linear-gradient(90deg, #4a0194,#992fc4,#e75af4);
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+header div{
+    height: 300px;
+    width: 550px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0px 10px;
+}
+header div h1{
+    font-size: 55px;
+    color: white;
+    width: 100%;
+}
+header div p{
+    color: white;
+    font-size: 22px;
+    width: 100%;
+}
+header div button{
+    border: 0px;
+    padding: 15px 40px;
+    font-size: 20px;
+    font-weight: bold;
+    border-radius: 10px;
+    background-color: white;
+    cursor: pointer;
+}
+header div button:active{
+    transform: translateY(3px);
+}
+/* ************************************************************************************************* */
+main{
+    padding: 50px;
+}
+fieldset{
+    border: 0px;
+    border-top: 1px solid #999;
+}
+main fieldset legend{
+    text-align: center;
+}
+main fieldset div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 50px;
+}
+main fieldset div section{
+    width: 200px;
+    /* height: 300px; */
+    box-shadow: 1px 1px 5px #999;
+    padding: 15px;
+    border-radius: 10px;
+}
+main fieldset div section img{
+    width: 100%;
+}
+main fieldset div section p{
+    margin: 10px 0px;
+}
+main fieldset div section button{
+    background-color: #4a0194;
+    color: white;
+    border: 0px;
+    padding: 10px;
+    font-size: 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    width: 90%;
+    display: block;
+    margin: auto;
+}
+main fieldset div section button:active{
+    transform: translateY(3px);
+}
